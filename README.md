@@ -4,6 +4,8 @@ A financial reporting dashboard that simulates the kind of reports a Data & Repo
 
 Built using the **Northwind** dataset — a standard sample database representing a trading company with customers, orders, and products. Orders are treated as invoices to simulate a real accounting software environment.
 
+Dashboard Link: https://smb-reporting.streamlit.app/
+
 ---
 
 ## Business Context
